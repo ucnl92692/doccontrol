@@ -61,9 +61,7 @@ class DocumentoFisico:
         print("-" * 50)
 
 
-# ==========================================
 # NUEVA SUBCLASE: PLANOS (Clase Hija)
-# ==========================================
 class Planos(DocumentoFisico):
     def __init__(self, id_doc: str, empresa: str, fecha_doc: datetime, tema: str, ubicacion: Ubicacion, tipo_plano: str, titulo: str):
         # Invocamos al constructor de la clase padre (DocumentoFisico)
